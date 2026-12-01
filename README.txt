@@ -153,3 +153,7 @@ Credits:
 		Poptrox (github.com/ajlkn/jquery.poptrox)
 		Scrollex (github.com/ajlkn/jquery.scrollex)
 		Responsive Tools (github.com/ajlkn/responsive-tools)
+Repair photography
+images/repair.jpg — https://www.pexels.com/photo/hand-with-screwdriver-fixing-motherboard-7639373/
+images/workbench.jpg — https://www.pexels.com/photo/a-man-fixing-a-laptop-7639370/
+Both photographs are used under the Pexels License: https://www.pexels.com/license/
