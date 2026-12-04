@@ -454,3 +454,55 @@ form .btn {
   cursor: pointer;
   justify-self: start;
 }
+
+/* The workbench photograph follows the reading direction in both languages. */
+.workshop-hero {
+  --shade-direction: 90deg;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #101914;
+}
+[dir="rtl"] .workshop-hero { --shade-direction: 270deg; }
+.workshop-hero .hero-grid {
+  display: block;
+  padding-block: clamp(64px, 8vw, 124px);
+}
+.workshop-hero .hero-grid > div { max-width: 700px; }
+.workshop-hero .photo {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.workshop-hero .photo img {
+  height: 100%;
+  border-radius: 0;
+  object-position: center 52%;
+}
+.workshop-hero .photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--shade-direction), #0c1712 5%, #101a16f2 26%, #0c1511d9 45%, #10191455 75%, #10191422);
+}
+.workshop-hero .kicker { color: #d3ff91; }
+.workshop-hero h1 { font-size: clamp(3rem, 5.9vw, 6rem); }
+.workshop-hero p { color: #e0e6df; }
+.workshop-hero .secondary { background: #15221acc; border-color: #93a295; }
+.repair-shortcuts { background: #e6efd9; border-bottom: 1px solid #c6d3bc; }
+.repair-shortcuts .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; padding-block: 12px; }
+.repair-shortcuts strong { margin-inline-end: auto; }
+.repair-shortcuts a { padding-block: 7px; color: #2a4730; font-weight: 600; }
+.guide-aside { padding: clamp(20px, 3vw, 40px); background: #e8eddc; border-radius: 12px; }
+.guide-aside h2 { font-size: 2rem; margin-block: 24px 12px; }
+a.btn, button.btn { min-height: 44px; }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #228365; outline-offset: 3px; }
+@media (max-width: 760px) {
+  .workshop-hero .hero-grid { padding-block: 38px 0; }
+  .workshop-hero .photo { position: relative; margin: 28px calc(-1 * clamp(20px, 5vw, 88px)) 0; }
+  .workshop-hero .photo img { height: clamp(155px, 41vw, 270px); }
+  .workshop-hero .photo::after { background: linear-gradient(to bottom, #101914, transparent 35%); }
+  .repair-shortcuts .wrap { gap: 0 18px; }
+  .repair-shortcuts strong { flex-basis: 100%; }
+  .nav { flex-wrap: wrap; }
+}
